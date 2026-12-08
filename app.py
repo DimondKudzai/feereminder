@@ -153,10 +153,10 @@ def send_sms_sync(user_id, recipients):
 
 
         msg = (
-            f"{user.school_name}: Fees reminder for "
+            f"{user.school_name}: Wishing you "
             f"{recipient['name']}. "
-            f"Balance: {symbol}{recipient['balance']:.2f}. "
-            f"Query Admin."
+           # f"Balance: {symbol}{recipient['balance']:.2f}. "
+            f"Happy December Holidays and Christmas."
         )
 
 
